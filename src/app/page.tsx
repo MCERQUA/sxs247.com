@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
@@ -7,6 +8,10 @@ import { MembershipTiers } from "@/components/sections/MembershipTiers";
 import { FAQ } from "@/components/sections/FAQ";
 import { CTA } from "@/components/sections/CTA";
 import { FAQS } from "@/lib/site-data";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://sxs247.com" },
+};
 
 export default function HomePage() {
   return (
