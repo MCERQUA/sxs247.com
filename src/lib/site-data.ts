@@ -1,8 +1,8 @@
 export const BUSINESS = {
   name: "SXS247",
-  tagline: "24/7 Off-Road Roadside Assistance.",
+  tagline: "Off-Road Roadside Assistance.",
   description:
-    "SXS247 is a 24/7 roadside assistance and recovery dispatch membership service for SxS, UTV, and ATV riders — connecting stranded riders with vetted local recovery partners across Arizona and the Southwest desert OHV recreation areas.",
+    "SXS247 is a roadside assistance and recovery dispatch membership service for SxS, UTV, and ATV riders — connecting stranded riders with local recovery partners across Arizona and the Southwest desert OHV recreation areas.",
   email: "hello@sxs247.com",
   location: "Serving Arizona & Southwest desert OHV recreation areas",
   url: "https://sxs247.com",
@@ -31,7 +31,7 @@ export const FOOTER_LINKS = [
   {
     title: "Services",
     items: [
-      { label: "Emergency Roadside Dispatch", href: "/services/emergency-roadside-dispatch" },
+      { label: "Roadside Dispatch", href: "/services/emergency-roadside-dispatch" },
       { label: "Winch-Out & Recovery", href: "/services/winch-out-recovery" },
       { label: "Mechanical Field Assistance", href: "/services/mechanical-field-assistance" },
       { label: "Flatbed & Trailer Transport", href: "/services/flatbed-trailer-transport" },
@@ -63,13 +63,13 @@ export interface Service {
 export const SERVICES: Service[] = [
   {
     slug: "emergency-roadside-dispatch",
-    name: "Emergency Roadside Dispatch",
+    name: "Roadside Dispatch",
     shortName: "Roadside Dispatch",
     icon: "Siren",
     summary:
-      "Submit a request and we connect you with the nearest available recovery partner in our network — day or night.",
+      "Submit a request and we connect you with the nearest available recovery partner in our network.",
     heroSubtitle:
-      "When your SxS, UTV, or ATV breaks down or gets stuck, every minute matters. Submit a dispatch request with your location and situation, and our team works to connect you with a vetted local recovery partner as quickly as possible.",
+      "When your SxS, UTV, or ATV breaks down or gets stuck, every minute matters. Submit a dispatch request with your location and situation, and our team works to connect you with a local recovery partner.",
     whatsIncluded: [
       "Dispatch request routed to the nearest available network partner",
       "Status updates while help is on the way",
@@ -120,8 +120,7 @@ export const SERVICES: Service[] = [
       { title: "Post-recovery check", body: "A quick check to confirm your vehicle is safe to continue riding or needs further repair." },
     ],
     faqs: [
-      { q: "What if my vehicle is damaged during recovery?", a: "Recovery partners in our network are vetted for off-road recovery experience; any damage concerns are handled directly with the dispatched partner per their service terms." },
-      { q: "Can you recover vehicles at night?", a: "Yes — this is a 24/7 dispatch network, though response times can vary by time and location." },
+      { q: "What if my vehicle is damaged during recovery?", a: "Any damage concerns are handled directly with the dispatched partner per their service terms." },
       { q: "Do you carry recovery equipment yourselves?", a: "SXS247 is a dispatch network connecting you with local recovery partners who carry the equipment — we don't operate the recovery trucks ourselves." },
     ],
   },
@@ -136,7 +135,7 @@ export const SERVICES: Service[] = [
       "Not every breakdown needs a tow. A dead battery, empty tank, or flat tire can often be fixed on the spot — our network partners handle basic field repairs so you can keep riding.",
     whatsIncluded: [
       "Battery jump-start",
-      "Emergency fuel delivery",
+      "Fuel delivery",
       "Flat tire change (spare required)",
       "Basic diagnostic to determine if further towing is needed",
     ],
@@ -235,10 +234,8 @@ export const MEMBERSHIP_TIERS = [
   },
 ];
 
-export const STATS = [
-  { value: "2,400+", label: "Members protected" },
-  { value: "35+", label: "Recovery partners in network" },
-  { value: "5", label: "Desert regions covered" },
+export const STATS: { value: string; label: string }[] = [
+  
 ];
 
 
@@ -251,7 +248,7 @@ export const HOW_IT_WORKS = [
 
 export const FAQS = [
   { q: "Is SXS247 an emergency line like 911?", a: "No. For life-threatening emergencies, always call 911 first. SXS247 dispatches non-life-threatening roadside and recovery assistance for off-road vehicles." },
-  { q: "Do you own the tow trucks and recovery equipment?", a: "SXS247 is a dispatch network — we connect you with vetted local recovery partners who own and operate their own equipment, similar to how national roadside programs work." },
+  { q: "Do you own the tow trucks and recovery equipment?", a: "SXS247 is a dispatch network — we connect you with local recovery partners who own and operate their own equipment, similar to how national roadside programs work." },
   { q: "Do I need to be a member to get help?", a: "No — non-members can submit a dispatch request. Members get priority routing and discounted rates." },
   { q: "What areas do you cover?", a: "Arizona and Southwest desert OHV recreation areas. Coverage is expanding — see our Coverage Area page for current regions." },
   { q: "How fast is response time?", a: "Response time depends on your location, time of day, and partner availability in that area. Remote desert locations may take longer than areas near a town." },

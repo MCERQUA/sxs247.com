@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
-import { TrustBar } from "@/components/sections/TrustBar";
+
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { WhyUs } from "@/components/sections/WhyUs";
@@ -17,10 +17,10 @@ export default function HomePage() {
   return (
     <>
       <Hero
-        badge="24/7 Dispatch Network"
-        title="24/7 Off-Road Recovery. "
+        badge="Dispatch Network"
+        title="Off-Road Recovery. "
         titleAccent="Never Ride Alone."
-        subtitle="A dispatch network connecting SxS, UTV, and ATV riders with vetted local recovery partners across Arizona and the Southwest — day or night, on or off the trail. For life-threatening emergencies, call 911 first."
+        subtitle="A dispatch network connecting SxS, UTV, and ATV riders with local recovery partners across Arizona and the Southwest. For life-threatening emergencies, call 911 first."
         primaryCTA="Request Assistance"
         primaryHref="/contact"
         secondaryCTA="View Membership Plans"
@@ -29,7 +29,7 @@ export default function HomePage() {
         heroImage="/images/hero-night-recovery.jpg"
         heroImageAlt="A recovery tow truck with amber beacon lights active on a dark desert highway at night"
       />
-      <TrustBar />
+      
       <ServicesGrid />
       <HowItWorks />
       <WhyUs />

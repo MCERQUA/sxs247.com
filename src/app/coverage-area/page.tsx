@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 };
 
 const REGIONS = [
-  { name: "Central Arizona Desert Corridor", note: "Core coverage region with the highest partner density." },
+  { name: "Central Arizona Desert Corridor", note: "Desert riding areas in central Arizona." },
   { name: "Southwest Arizona / Colorado River Corridor", note: "Coverage extending toward popular dune and desert riding areas near the Arizona-California border." },
-  { name: "Southern Arizona Desert Trails", note: "Growing partner network — response times vary by specific location." },
+  { name: "Southern Arizona Desert Trails", note: "Response times vary by specific location." },
 ];
 
 export default function CoverageAreaPage() {
@@ -52,7 +52,6 @@ export default function CoverageAreaPage() {
 
           <FadeIn delay={0.1}>
             <p className="mt-10 text-sm text-muted-foreground leading-relaxed">
-              Coverage is actively expanding as we add vetted recovery partners in new areas.
               Not sure if your riding area is covered? Submit a request with your location and
               we&apos;ll confirm dispatch availability — even outside our core regions, we&apos;ll
               do what we can to connect you with the nearest available partner.

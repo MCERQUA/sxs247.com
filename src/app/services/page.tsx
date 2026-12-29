@@ -7,7 +7,7 @@ import { CTA } from "@/components/sections/CTA";
 export const metadata: Metadata = {
   title: "Roadside & Recovery Services",
   description:
-    "24/7 dispatch services for SxS, UTV, and ATV riders — emergency roadside dispatch, winch-out recovery, mechanical field assistance, and flatbed transport.",
+    "Dispatch services for SxS, UTV, and ATV riders — roadside dispatch, winch-out recovery, mechanical field assistance, and flatbed transport.",
 };
 
 export default function ServicesPage() {

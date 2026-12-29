@@ -9,27 +9,27 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "SXS247 — 24/7 Off-Road Roadside Assistance & Recovery",
+    default: "SXS247 — Off-Road Roadside Assistance & Recovery",
     template: "%s | SXS247",
   },
   description:
-    "SXS247 is a 24/7 roadside assistance and recovery dispatch network for SxS, UTV, and ATV riders across Arizona and Southwest desert OHV areas. Request help or join for priority dispatch.",
+    "SXS247 is a roadside assistance and recovery dispatch network for SxS, UTV, and ATV riders across Arizona and Southwest desert OHV areas. Request help or join for priority dispatch.",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: BUSINESS.url,
     siteName: "SXS247",
-    title: "SXS247 — 24/7 Off-Road Roadside Assistance & Recovery",
+    title: "SXS247 — Off-Road Roadside Assistance & Recovery",
     description:
-      "A 24/7 dispatch network connecting stranded SxS/UTV/ATV riders with vetted local recovery partners across Arizona and the Southwest.",
+      "A dispatch network connecting stranded SxS/UTV/ATV riders with local recovery partners across Arizona and the Southwest.",
     images: [
-      { url: "/og/default.jpg", width: 1200, height: 630, alt: "SXS247 — 24/7 Off-Road Roadside Assistance" },
+      { url: "/og/default.jpg", width: 1200, height: 630, alt: "SXS247 — Off-Road Roadside Assistance" },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SXS247 — 24/7 Off-Road Roadside Assistance & Recovery",
-    description: "A 24/7 dispatch network for stranded SxS/UTV/ATV riders across Arizona and the Southwest.",
+    title: "SXS247 — Off-Road Roadside Assistance & Recovery",
+    description: "A dispatch network for stranded SxS/UTV/ATV riders across Arizona and the Southwest.",
     images: ["/og/default.jpg"],
   },
   robots: { index: true, follow: true },
@@ -62,7 +62,7 @@ export default function RootLayout({
           <main className="pt-16 md:pt-20">{children}</main>
           <Footer
             businessName={BUSINESS.name}
-            description="A 24/7 roadside assistance and recovery dispatch network for SxS, UTV, and ATV riders across Arizona and the Southwest."
+            description="A roadside assistance and recovery dispatch network for SxS, UTV, and ATV riders across Arizona and the Southwest."
             email={BUSINESS.email}
             address={BUSINESS.location}
             links={FOOTER_LINKS}

@@ -8,7 +8,7 @@ import { FAQS } from "@/lib/site-data";
 export const metadata: Metadata = {
   title: "Membership Plans",
   description:
-    "SXS247 membership plans give SxS, UTV, and ATV riders priority dispatch routing and discounted rates on 24/7 roadside and recovery services.",
+    "SXS247 membership plans give SxS, UTV, and ATV riders priority dispatch routing and discounted rates on roadside and recovery services.",
 };
 
 export default function MembershipPage() {

@@ -32,11 +32,6 @@ export function MembershipTiers() {
                     : "bg-background border-border"
                 )}
               >
-                {tier.highlighted && (
-                  <span className="self-start mb-4 px-3 py-1 rounded-full bg-primary text-primary-foreground text-xs font-semibold uppercase tracking-wide">
-                    Most Popular
-                  </span>
-                )}
                 <h3 className="font-heading font-bold text-2xl">{tier.name}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{tier.description}</p>
                 <div className="mt-6 flex items-baseline gap-2">

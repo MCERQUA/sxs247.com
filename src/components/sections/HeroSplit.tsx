@@ -28,7 +28,7 @@ const DEFAULTS = {
   titleAccent: " You Can Trust",
   subtitle:
     "A benefit-focused description that explains what you do and the value you deliver. Two lines max.",
-  badge: "Trusted by 500+ clients",
+  badge: "Off-Road Riders",
   primaryCTA: "Get Started",
   primaryHref: "/contact",
   secondaryCTA: "Learn More",

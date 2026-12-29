@@ -6,13 +6,13 @@ import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChi
 const REASONS = [
   {
     icon: ShieldCheck,
-    title: "Vetted local recovery partners",
-    body: "Every partner in our network is vetted for off-road recovery experience — not a generic road-car tow truck showing up unequipped.",
+    title: "Local recovery partners",
+    body: "We connect you with independent local recovery partners — not a generic road-car tow service.",
   },
   {
     icon: MapPinned,
-    title: "Desert-specific expertise",
-    body: "Our network understands sand, mud, and rock terrain — recovery gear and technique built for the desert, not the highway.",
+    title: "Built for desert terrain",
+    body: "Dispatch works with trail names, mile markers, and GPS coordinates, not only street addresses.",
   },
   {
     icon: BadgeCheck,
@@ -22,7 +22,7 @@ const REASONS = [
   {
     icon: Eye,
     title: "Transparent dispatch process",
-    body: "You'll know who's coming, roughly when, and what to expect — no vague promises, no surprise fees sprung at pickup.",
+    body: "Submit a request, we locate a partner, and your partner heads out with an estimated arrival window.",
   },
 ];
 
@@ -35,10 +35,10 @@ export function WhyUs() {
             Why SXS247
           </p>
           <h2 className="text-3xl md:text-5xl font-heading font-bold">
-            A Dispatch Network You Can Trust
+            A Dispatch Network For Off-Road Riders
           </h2>
           <p className="mt-4 text-lg text-background/70">
-            Not a call center reading a script — a network built around real desert recovery experience.
+            Connecting riders with independent local recovery partners across Arizona and the Southwest.
           </p>
         </FadeIn>
 

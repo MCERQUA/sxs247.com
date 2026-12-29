@@ -4,7 +4,7 @@ import { LeadForm } from "@/components/sections/LeadForm";
 export const metadata: Metadata = {
   title: "Request Assistance",
   description:
-    "Request 24/7 roadside assistance or join SXS247 membership. For life-threatening emergencies, call 911 first.",
+    "Request roadside assistance or join SXS247 membership. For life-threatening emergencies, call 911 first.",
 };
 
 export default function ContactPage() {

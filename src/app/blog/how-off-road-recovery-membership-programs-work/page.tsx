@@ -19,7 +19,7 @@ export default function Post() {
       <h2>It's a dispatch network, not a fleet</h2>
       <p>
         Programs like this typically don't own the trucks and equipment themselves. Instead, they
-        maintain a vetted network of independent local recovery operators and act as the dispatch
+        maintain a network of independent local recovery operators and act as the dispatch
         layer — when you submit a request, the network identifies the nearest available partner
         and connects you. This is the same basic model national roadside programs use on paved
         roads, adapted for off-road terrain and equipment.
